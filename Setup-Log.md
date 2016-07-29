@@ -3,4 +3,6 @@
 * sudo apt-get install gnome-session-flashback
 * installed NVidia 361.42 driver
 * installed no-ip.com dyndns updater: https://www.noip.com/support/knowledgebase/installing-the-linux-dynamic-update-client-on-ubuntu/ (config file: /tmp/no-ip2.conf)
-* access via 'ssh marcel@lyrik.ddns.net'
+* access via 'ssh user@lyrik.ddns.net'
+* installed byobu
+* made everbody superuser (sudo su)
