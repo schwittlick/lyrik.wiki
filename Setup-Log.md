@@ -6,3 +6,4 @@
 * access via 'ssh user@lyrik.ddns.net'
 * installed byobu
 * made everbody superuser (sudo su)
+* sudo apt install ubuntu-restricted-extras
