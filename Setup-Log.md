@@ -7,3 +7,4 @@
 * installed byobu
 * made everbody superuser (sudo su)
 * sudo apt install ubuntu-restricted-extras
+* installed monitorix (as service, available: 192.168.2.31:8080/monitorix)
