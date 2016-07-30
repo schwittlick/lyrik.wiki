@@ -20,4 +20,4 @@ sudo update-rc.d noip2 defaults
 * installing caffe for 16.04: https://github.com/BVLC/caffe/wiki/Ubuntu-16.04-or-15.10-Installation-Guide
 * adjust the Makefile & downgrade protobuf to 2.5.0
 * (source /home/gene/.virtualenvs/caffe/bin/activate) activate this virtualenv for running caffe stuff
-* add export PYTHONPATH=/mnt/drive1/tools/caffe/python:$PYTHONPATH to .bashrc
+* edit the .bashrc according to https://github.com/mrzl/MLDIY/wiki/.bashrc
