@@ -1,4 +1,4 @@
-[Jupyter](http://jupyter.org/) is installed into the 'caffe' virtualenv. This lets us launch IPython notebooks which are remotely connected to lyrik. [tutorial](http://www.datasciencebytes.com/bytes/2015/12/18/using-jupyter-notebooks-securely-on-remote-linux-machines/)
+[Jupyter](http://jupyter.org/) is installed into the 'caffe' virtualenv. This lets us launch IPython notebooks which are remotely connected to the server. [tutorial](http://www.datasciencebytes.com/bytes/2015/12/18/using-jupyter-notebooks-securely-on-remote-linux-machines/)
 
 1) Server-side:
 
@@ -9,6 +9,6 @@ This launches the jupyter server on lyrik.
 
 2) Client-side
 
-    ssh -i /path/to/ssh/key -NL 8157:localhost:8888 user@lyrik.ddns.net
+    ssh -i /path/to/ssh/key -NL 8157:localhost:8888 user@server
 
-Then you can open `localhost:8888` in your local browser and work with notebooks, remotely connected to lyrik.
+Then you can open `localhost:8888` in your local browser and work with notebooks, remotely connected to the server.
