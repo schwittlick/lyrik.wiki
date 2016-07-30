@@ -16,4 +16,4 @@ sudo chmod 755 /etc/init.d/noip2
 sudo update-rc.d noip2 defaults
 ### script into /etc/init.d/noip2
 * installed cuda via sudo ./cuda_7.5.18_linux.run --override
-* copied cudnn to /usr/local/cuda/lib64
+* copied cudnn to /usr/local/cuda/lib64 & /usr/local/cuda/include
