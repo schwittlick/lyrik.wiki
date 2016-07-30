@@ -21,11 +21,3 @@ sudo update-rc.d noip2 defaults
 * adjust the Makefile & downgrade protobuf to 2.5.0
 * (source /home/gene/.virtualenvs/caffe/bin/activate) activate this virtualenv for running caffe stuff
 * add export PYTHONPATH=/mnt/drive1/tools/caffe/python:$PYTHONPATH to .bashrc
-* add this to export:
-
-`# adds cuda to path`
-`export CUDA_HOME=/usr/local/cuda`
-`export LD_LIBRARY_PATH=${CUDA_HOME}/lib64`
-
-`PATH=${CUDA_HOME}/bin:${PATH}`
-`export PATH`
