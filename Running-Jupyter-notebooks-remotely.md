@@ -11,4 +11,5 @@ This launches the jupyter server on lyrik.
 
     ssh -i /path/to/ssh/key -NL 8157:localhost:8888 user@server
 
+There is no confirmation or anything. It's just working...
 Then you can open `localhost:8157` in your local browser and work with notebooks, remotely connected to the server.
