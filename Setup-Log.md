@@ -21,3 +21,11 @@ sudo update-rc.d noip2 defaults
 * adjust the Makefile & downgrade protobuf to 2.5.0
 * (source /home/gene/.virtualenvs/caffe/bin/activate) activate this virtualenv for running caffe stuff
 * edit the .bashrc according to https://github.com/mrzl/MLDIY/wiki/.bashrc
+
+# install torch
+
+install Torch from [instructions](torch.ch/docs/getting-started.html#_).
+
+    git clone https://github.com/torch/distro.git ~/torch --recursive
+    cd ~/torch; bash install-deps;
+    ./install.sh
