@@ -9,3 +9,4 @@
 * sudo apt install ubuntu-restricted-extras
 * installed monitorix http://xmodulo.com/web-based-lightweight-system-monitor-linux.html (as service, available: 192.168.2.31:8080/monitorix)
 * globally mount data drive to /mnt/data/ (http://ubuntuhandbook.org/index.php/2014/07/mount-partitions-automatically-ubuntu-14-04/)
+* installed virtualenv, virtualenvwrapper( sudo easy_install virtualenvwrapper, mkdir ~/.virtualenvs )
