@@ -18,3 +18,4 @@ sudo update-rc.d noip2 defaults
 * installed cuda via sudo ./cuda_7.5.18_linux.run --override
 * copied cudnn to /usr/local/cuda/lib64 & /usr/local/cuda/include
 * installing caffe for 16.04: https://github.com/BVLC/caffe/wiki/Ubuntu-16.04-or-15.10-Installation-Guide
+* adjust the Makefile & downgrade protobuf to 2.5.0
