@@ -40,5 +40,5 @@ install tensorflow from [instructions (section virtualenv installation)](https:/
     # Ubuntu/Linux 64-bit, GPU enabled, Python 2.7
     # Requires CUDA toolkit 7.5 and CuDNN v4. For other versions, see "Install from sources" below.
     (venv)$ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow-0.10.0rc0-cp27-none-linux_x86_64.whl
-    (venv name)$ pip install --upgrade $TF_BINARY_URL
+    (venv)$ pip install --upgrade $TF_BINARY_URL
 
