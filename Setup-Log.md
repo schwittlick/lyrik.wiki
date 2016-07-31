@@ -24,10 +24,21 @@ sudo update-rc.d noip2 defaults
 
 # install torch
 
-install Torch from [instructions](torch.ch/docs/getting-started.html#_).
+install Torch from [instructions](http://torch.ch/docs/getting-started.html#_).
 
     git clone https://github.com/torch/distro.git torch --recursive
     cd torch
     bash install-deps;
     ./install.sh
     source ~/.bashrc
+
+# install tensorflow
+
+install tensorflow from [instructions (section virtualenv installation)](https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html#virtualenv-installation):
+
+    # go into the venv
+    # Ubuntu/Linux 64-bit, GPU enabled, Python 2.7
+    # Requires CUDA toolkit 7.5 and CuDNN v4. For other versions, see "Install from sources" below.
+    (venv)$ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow-0.10.0rc0-cp27-none-linux_x86_64.whl
+    (venv name)$ pip install --upgrade $TF_BINARY_URL
+
