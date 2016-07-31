@@ -1,4 +1,4 @@
-Check GPU usage here:
+Check GPU usage & general system monitor here:
 
     http://lyrik.ddns.net:8080/monitorix
 
