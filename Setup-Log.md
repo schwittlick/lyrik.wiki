@@ -30,3 +30,4 @@ install Torch from [instructions](torch.ch/docs/getting-started.html#_).
     cd torch
     bash install-deps;
     ./install.sh
+    source ~/.bashrc
