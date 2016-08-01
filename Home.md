@@ -5,3 +5,7 @@ Check GPU usage & general system monitor here:
 For command line GPU load info:
 
     nvidia-smi
+
+Check filesize of a folder:
+
+    du -hs foldername
