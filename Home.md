@@ -12,4 +12,4 @@ Find out who is running a task, e.g. of a GPU memory intensive task you see via 
 
 Count files in folder
 
-    ls -F **foldername** | grep -v / | wc -l
+    ls -F foldername | grep -v / | wc -l
