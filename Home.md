@@ -9,3 +9,7 @@ Check filesize of a folder:
 Find out who is running a task, e.g. of a GPU memory intensive task you see via nvidia-smi:
 
     ps u PID
+
+Count files in folder
+
+    ls -F **foldername** | grep -v / | wc -l
