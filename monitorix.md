@@ -1,6 +1,6 @@
-Check GPU usage & general system monitor here:
+Check GPU usage & general system monitor 
 
-    [http://lyrik.ddns.net:8080/monitorix](http://lyrik.ddns.net:8080/monitorix)
+[http://lyrik.ddns.net:8080/monitorix](http://lyrik.ddns.net:8080/monitorix)
 
 To edit the configuration:
 
