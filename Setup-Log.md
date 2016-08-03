@@ -42,3 +42,7 @@ install tensorflow from [instructions (section virtualenv installation)](https:/
     (venv)$ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow-0.10.0rc0-cp27-none-linux_x86_64.whl
     (venv)$ pip install --upgrade $TF_BINARY_URL
 
+# installed cudarray globally (without cudnn support for now as compilation failed with it)
+
+    /mnt/drive1/setup/cudarray/
+    /usr/local/lib/libcudarray.so
