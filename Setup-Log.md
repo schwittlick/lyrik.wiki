@@ -46,3 +46,12 @@ install tensorflow from [instructions (section virtualenv installation)](https:/
 
     /mnt/drive1/setup/cudarray/
     /usr/local/lib/libcudarray.so
+
+# In order to compile Caffe without the memcpy error:
+
+    After a long time looking through various internet sources I solved this problem by going to the Makefile and changing        the line
+
+    NVCCFLAGS += -ccbin=$(CXX) -Xcompiler -fPIC $(COMMON_FLAGS)
+    into
+
+    NVCCFLAGS += -D_FORCE_INLINES -ccbin=$(CXX) -Xcompiler -fPIC $(COMMON_FLAGS)
