@@ -57,3 +57,4 @@ install tensorflow from [instructions (section virtualenv installation)](https:/
     NVCCFLAGS += -D_FORCE_INLINES -ccbin=$(CXX) -Xcompiler -fPIC $(COMMON_FLAGS)
 
 - installed anaconda to /mnt/drive1/tools/anaconda2 (needs .bashrc update)
+- installed caffe into caffe-anaconda environment
