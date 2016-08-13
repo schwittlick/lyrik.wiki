@@ -13,3 +13,5 @@ The global anaconda environments are stored in **/mnt/drive1/tools/anaconda2/env
     source activate *envname*
 
     e.g. source activate caffe
+
+Quick info: http://conda.pydata.org/docs/_downloads/conda-cheatsheet.pdf
