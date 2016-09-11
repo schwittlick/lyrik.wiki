@@ -15,3 +15,9 @@ The global anaconda environments are stored in **/mnt/drive1/tools/anaconda2/env
     e.g. source activate caffe
 
 Quick info: http://conda.pydata.org/docs/_downloads/conda-cheatsheet.pdf
+
+
+## Anaconda Environment 'py3'
+created a symlink to find boost for python3:
+
+    ln -s /usr/lib/x86_64-linux-gnu/libboost_python-py35.so /usr/lib/x86_64-linux-gnu/libboost_python3.so
