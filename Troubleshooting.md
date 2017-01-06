@@ -8,6 +8,8 @@ In case the IP differs, restart the no-ip DUC by calling:
 
     sudo /usr/local/bin/noip2
 
+(this is not how you restart it. you gotta kill the process first... `ps aux | grep noip2`)
+
 If this didn't help, login to http://www.noip.com/ and update the dns entry. 
 
 If http://www.wieistmeineip.de doesn't give you an IPv4 ip, wait an hour or two until we got a new IP from Telekom.
