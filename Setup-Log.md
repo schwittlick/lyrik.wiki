@@ -14,6 +14,9 @@
 sudo touch /etc/init.d/noip2
 sudo chmod 755 /etc/init.d/noip2
 sudo update-rc.d noip2 defaults
+* installed openblas (driv1/tools) to /usr/local/openblas 
+* installed faiss (driv1/tools) cpu/gpu version with python3
+
 ### script into /etc/init.d/noip2
 * installed cuda via sudo ./cuda_7.5.18_linux.run --override
 * copied cudnn to /usr/local/cuda/lib64 & /usr/local/cuda/include
@@ -21,8 +24,6 @@ sudo update-rc.d noip2 defaults
 * adjust the Makefile & downgrade protobuf to 2.5.0
 * (source /home/gene/.virtualenvs/caffe/bin/activate) activate this virtualenv for running caffe stuff
 * edit the .bashrc according to https://github.com/mrzl/MLDIY/wiki/.bashrc
-* installed openblas (driv1/tools) to /usr/local/openblas 
-* installed faiss (driv1/tools) cpu/gpu version with python3
 
 # install torch
 
