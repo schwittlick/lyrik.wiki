@@ -21,3 +21,7 @@ Get random file from folder
 Measure the execution time of a terminal process
 
     time **command**
+
+Repeatedly watch GPU
+
+    watch -n 0,1 ndivia-smi
