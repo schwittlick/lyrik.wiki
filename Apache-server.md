@@ -28,4 +28,4 @@ ProxyPassReverse /ra http://127.0.0.1:9876/
 ServerName localhost
 </VirtualHost>
 ```
-
+If we have multiple apps running at the same time we should consider load balancing.
