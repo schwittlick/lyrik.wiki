@@ -15,7 +15,7 @@ Status:
 
 The root index page is: under `/var/www/html/index.html`
 
-To add you application which runs under a certain port (not 80) add to the following file:
+To add you application which runs under a certain port (9876) add to the following file:
 `/etc/apache2/sites-available/000-default.conf `
 In a fashion like the example:
 
