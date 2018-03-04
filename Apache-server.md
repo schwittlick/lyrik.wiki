@@ -15,9 +15,9 @@ Status:
 
 The root index page is: under `/var/www/html/index.html`
 
-To add you application which runs under a certain port (9876) add to the following file:
+To add you application which runs under a certain port (9876) 2 lines (ProxyPass & ProxyPassReverse with url visible url path and local port) to the following file:
+
 `/etc/apache2/sites-available/000-default.conf `
-In a fashion like the example:
 
 ```
 # Example
@@ -25,6 +25,8 @@ In a fashion like the example:
 ProxyPreserveHost On
 ProxyPass        /ra http://127.0.0.1:9876/
 ProxyPassReverse /ra http://127.0.0.1:9876/
+# ProxyPass        /myCoolNewApp http://127.0.0.1:19000/
+# ProxyPassReverse /myCoolNewApp http://127.0.0.1:19000/
 ServerName localhost
 </VirtualHost>
 ```
